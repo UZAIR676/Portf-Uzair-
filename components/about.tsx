@@ -5,9 +5,8 @@ import { useRef } from "react"
 
 import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
-import image from './image.png'
-import imageL from "./img1.jpg"
-import img from './uzair .png'
+
+import peak from './peak.jpeg'
 
 
 
@@ -49,7 +48,7 @@ export default function About() {
             <div className="absolute inset-0 bg-gradient-to-tr from-primary to-purple-500 opacity-20 z-10" />
             <div className="absolute inset-0 backdrop-blur-sm z-0" />
             <Image
-              src={img}
+              src={peak}
               alt="Profile"
               layout="responsive"
               width={600}
@@ -86,7 +85,7 @@ export default function About() {
               I’m a passionate developer with 2+ years of experience building web applications using the MERN stack. I specialize in creating responsive, user-friendly interfaces with React and developing robust backend systems with Node.js. Currently, I’m expanding my expertise in Data Science, focusing on Machine Learning and Deep Learning.
 </p>
 <p className="text-muted-foreground">
-  My journey in tech began at UET Taxila, and I’m now continuing my studies at LaGuardia Community College (CUNY). I’ve worked on multiple projects and websites, and I’m now focusing on growing my expertise in Data Science while continuing to build full-stack AI based applications.
+  My journey in tech began at UET Taxila, and I’m now continuing my studies at LaGuardia Community College (CUNY) with the GPA of 3.2 .I’ve worked on multiple projects and websites, and I’m now focusing on growing my expertise in Data Science while continuing to build full-stack AI based applications.
 
 </p>
 
